@@ -1,0 +1,8 @@
+build
+golds
+.vscode
+
+*.env
+*.sqlite
+*.idea
+
